@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Open Source Alternative to 1Password: Bitwarden | Your No.1</title>
+<meta name="description" content="Bitwarden is an open-source password manager with free sync, browser extensions, and self-hosting. Compare licensing, platforms, and fit vs 1Password.">
+<link rel="canonical" href="/gfy0/en/alternatives/1password/">
+<style>body{font-family:system-ui,-apple-system,'Segoe UI',sans-serif;margin:0;color:#17202a;background:#f5f6f8}
+header,main,footer{max-width:960px;margin:0 auto;padding:24px 20px}
+.brand{font-weight:700;color:inherit;text-decoration:none}
+.eyebrow{color:#5b6b7a;text-transform:uppercase;letter-spacing:.08em;font-size:13px}
+.grid{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
+.card{background:#fff;border:1px solid #dfe5ea;border-radius:12px;padding:16px}
+.card h3{margin:0 0 8px}.card p{margin:0;color:#435364}
+a{color:#0b5cad} table{border-collapse:collapse;background:#fff}th,td{border:1px solid #dfe5ea;padding:8px;text-align:left} nav a{margin-right:16px}</style></head><body>
+<header><a class="brand" href="/gfy0/en/discover/">Your No.1</a> <nav><a href="/gfy0/en/alternatives/">Open-source alternatives</a> <a href="https://github.com/gfy0/gfy0/issues/new/choose">Suggest a project</a></nav></header>
+<main><h1>Open Source Alternative to 1Password: Bitwarden</h1>
+<p>Bitwarden is an encrypted-vault password manager with clients for every major platform, a usable free tier, and the option to self-host the server. Its core code is open source; some enterprise modules are not — details below.</p>
+<h2>The project</h2>
+<ul>
+<li><strong>Positioning:</strong> Password manager for individuals, families, and businesses; plus Secrets Manager for machine credentials and Bitwarden Send for sharing (separate products/plans).</li>
+<li><strong>Platforms:</strong> Windows, macOS, Linux desktop; iOS/Android; browser extensions; web vault; CLI.</li>
+<li><strong>License:</strong> Clients GPL-3.0; server AGPL-3.0; code under <code>/bitwarden_license</code> (e.g. Commercial.Core, SSO integration for larger organizations) under the source-available Bitwarden License, which Bitwarden states is not an OSI open-source license and requires a paid subscription for production use.</li>
+<li><strong>Activity:</strong> Frequent releases through late 2026 (desktop 2026.11.0 reported 19 November 2026; server 2026.11.4 reported 15 December 2026) — actively maintained. Bitwarden also publishes third-party security audit reports.</li>
+<li><strong>Official site:</strong> <a href="https://bitwarden.com" rel="noopener">https://bitwarden.com</a></li>
+<li><strong>Source:</strong> <a href="https://github.com/bitwarden" rel="noopener">https://github.com/bitwarden</a> (server: bitwarden/server; clients: bitwarden/clients)</li>
+</ul>
+<h2>Key differences from 1Password</h2>
+<ul>
+<li>Open-source core and self-hosting option vs 1Password&#x27;s proprietary, cloud-only service.</li>
+<li>Free tier includes cross-device sync of core vault items (verify current plan limits before publishing — <em>exact limits not verified in this draft</em>); 1Password is paid-only after trial.</li>
+<li>1Password is known for polished UX, Travel Mode, and Watchtower-style features; Bitwarden&#x27;s interface is more utilitarian, and some advanced/enterprise features sit in paid plans or the non-open-source modules.</li>
+<li>Both use end-to-end encrypted vaults; migrating means exporting/importing items and re-checking attachments, TOTP seeds, and shared vaults manually.</li>
+</ul>
+<h2>Comparison</h2>
+<table>
+<tr><th>Dimension</th><th>1Password</th><th>Bitwarden</th></tr>
+<tr><td>License</td><td>Proprietary</td><td>Clients GPL-3.0, server AGPL-3.0, some modules Bitwarden License</td></tr>
+<tr><td>Self-hosting</td><td>No</td><td>Yes (enterprise modules need subscription)</td></tr>
+<tr><td>Platforms</td><td>Windows, macOS, Linux, iOS, Android, browsers</td><td>Windows, macOS, Linux, iOS, Android, browsers, CLI</td></tr>
+<tr><td>Free tier</td><td>Trial only</td><td>Free plan available</td></tr>
+<tr><td>Source auditability</td><td>Closed source</td><td>Open core; published audits</td></tr>
+<tr><td>Account required</td><td>Yes</td><td>Yes for cloud; self-hosted uses your instance</td></tr>
+<tr><td>Cost model</td><td>Subscription</td><td>Free tier + paid plans</td></tr>
+</table>
+<h2>Who should switch / who should not</h2>
+<ul>
+<li><strong>Good fit:</strong> Individuals/families wanting free cross-device sync, teams wanting auditable code or self-hosting, and Linux users.</li>
+<li><strong>Think twice:</strong> Users who value 1Password&#x27;s specific UX/features (e.g. Travel Mode) or organizations needing SSO/enterprise features without a Bitwarden subscription — those modules are not open source.</li>
+</ul>
+<h2>Project pages</h2>
+<ul>
+<li><a href="/gfy0/en/projects/bitwarden/">Bitwarden project page</a></li>
+<li>Related: <code>/en/alternatives/slack/</code>, <code>/en/alternatives/zoom/</code> (self-hosting theme)</li>
+</ul>
+<h2>Sources (checked 2026-12-29)</h2>
+<ul>
+<li>Licensing: <a href="https://github.com/bitwarden/server/blob/HEAD/LICENSE_FAQ.md" rel="noopener">https://github.com/bitwarden/server/blob/HEAD/LICENSE_FAQ.md</a> ; <a href="https://en.wikipedia.org/wiki/Bitwarden" rel="noopener">https://en.wikipedia.org/wiki/Bitwarden</a></li>
+<li>Activity/audits: <a href="https://buildforpeople.dev/articles/best-open-source-password-managers" rel="noopener">https://buildforpeople.dev/articles/best-open-source-password-managers</a> ; <a href="https://startwithidentity.com/articles/top-7-open-source-password-managers/" rel="noopener">https://startwithidentity.com/articles/top-7-open-source-password-managers/</a> (server 2026.11.4, 15 Dec 2026)</li>
+</ul></main>
+<footer><p>Free project directory. Listing does not imply affiliation or endorsement.</p></footer>
+</body></html>
