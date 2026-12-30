@@ -1,0 +1,257 @@
+{
+  "generated_from": "codex/your-no1-pages published-directory.json (28) + en/discover snapshot 2026-12-30",
+  "projects": [
+    {
+      "name": "Ruff",
+      "slug": "ruff",
+      "description": "An open-source Python linter and code formatter.",
+      "source": "https://github.com/astral-sh/ruff",
+      "legacy_path": "candidate-2d363b22-7dc6-41ba-8ec1-15df712aae9b"
+    },
+    {
+      "name": "Stylelint",
+      "slug": "stylelint",
+      "description": "An open-source CSS linter.",
+      "source": "https://github.com/stylelint/stylelint",
+      "legacy_path": "candidate-c17c13e4-b891-4681-8427-c439412d02e2"
+    },
+    {
+      "name": "SQLFluff",
+      "slug": "sqlfluff",
+      "description": "An open-source SQL linter.",
+      "source": "https://github.com/sqlfluff/sqlfluff",
+      "legacy_path": "candidate-8b6da526-e975-4a83-867a-64d0de5e2b77"
+    },
+    {
+      "name": "dprint",
+      "slug": "dprint",
+      "description": "An open-source code formatting tool.",
+      "source": "https://github.com/dprint/dprint",
+      "legacy_path": "candidate-55160d98-cef5-4a22-89fa-7e5d61e6564c"
+    },
+    {
+      "name": "Prettier",
+      "slug": "prettier",
+      "description": "A code formatter that applies a consistent formatting style.",
+      "source": "https://github.com/prettier/prettier",
+      "legacy_path": "candidate-2ea7bb58-9a6e-416a-8f59-1b9a82f34d79"
+    },
+    {
+      "name": "ESLint",
+      "slug": "eslint",
+      "description": "A tool for finding problematic patterns in JavaScript code.",
+      "source": "https://github.com/eslint/eslint",
+      "legacy_path": "candidate-bd71d4f1-f43c-43e5-8952-21266034fddf"
+    },
+    {
+      "name": "jq",
+      "slug": "jq",
+      "description": "jq is a lightweight and flexible command-line JSON processor.",
+      "source": "https://jqlang.org/",
+      "legacy_path": "candidate-904663f7-b642-4218-a68a-ce30b8bb9641"
+    },
+    {
+      "name": "Deno",
+      "slug": "deno",
+      "description": "Deno is a fast, open-source, fully Node-compatible JS runtime with TypeScript and everything else you need baked right in.",
+      "source": "https://deno.com/",
+      "legacy_path": "candidate-0d6e9e02-448a-49be-986b-85e46ab2d6f3"
+    },
+    {
+      "name": "Shotcut",
+      "slug": "shotcut",
+      "description": "Shotcut is a free, open source, cross-platform video editor.",
+      "source": "https://shotcut.org/",
+      "legacy_path": "candidate-d549b449-f36d-4ad2-b664-05b0cc394f8e"
+    },
+    {
+      "name": "Zotero",
+      "slug": "zotero",
+      "description": "Zotero is a free, open-source research tool that helps you collect, organize, and analyze research and share it in a variety of ways.",
+      "source": "https://www.zotero.org/about/",
+      "legacy_path": "candidate-522ebd3d-a661-4757-a4f5-4c956348b7f8"
+    },
+    {
+      "name": "Joplin",
+      "slug": "joplin",
+      "description": "Joplin is a free, open source note taking and to-do application, which can handle a large number of notes organised into notebooks.",
+      "source": "https://joplinapp.org/help/",
+      "legacy_path": "candidate-15a313fe-684c-487b-b5e4-9b7d5101d626"
+    },
+    {
+      "name": "KiCad",
+      "slug": "kicad",
+      "description": "KiCad is an open source software suite for Electronic Design Automation (EDA).",
+      "source": "https://www.kicad.org/about/kicad/",
+      "legacy_path": "candidate-c9035e19-fd8d-4e03-811f-e61188f8d977"
+    },
+    {
+      "name": "FreeCAD",
+      "slug": "freecad",
+      "description": "FreeCAD is an open-source parametric 3D modeler for designing real-life objects of any size.",
+      "source": "https://github.com/FreeCAD/FreeCAD",
+      "legacy_path": "candidate-1a278f8e-7bf9-4d96-8593-5d67abc267e9"
+    },
+    {
+      "name": "LibreOffice",
+      "slug": "libreoffice",
+      "description": "LibreOffice is an open source office suite created by you, for you.",
+      "source": "https://www.libreoffice.org/",
+      "legacy_path": "candidate-913fc4ba-78bf-419c-979d-b73f2816593a"
+    },
+    {
+      "name": "Audacity",
+      "slug": "audacity",
+      "description": "Audacity is the world's most popular free software for recording and editing audio.",
+      "source": "https://www.audacityteam.org/",
+      "legacy_path": "candidate-9ed303f6-b4b4-43a8-983c-bd1a45a11233"
+    },
+    {
+      "name": "GIMP",
+      "slug": "gimp",
+      "description": "GIMP is a cross-platform image editor available for GNU/Linux, macOS, Windows and more operating systems.",
+      "source": "https://www.gimp.org/",
+      "legacy_path": "candidate-7c9e8810-2b76-43ee-9f9f-88edf42fc1c4"
+    },
+    {
+      "name": "OBS Studio",
+      "slug": "obs-studio",
+      "description": "OBS Studio is software designed for capturing, compositing, encoding, recording, and streaming video content, efficiently.",
+      "source": "https://github.com/obsproject/obs-studio",
+      "legacy_path": "candidate-acf48b80-614b-436b-a10a-26e3135f1cec"
+    },
+    {
+      "name": "Godot Engine",
+      "slug": "godot-engine",
+      "description": "Godot Engine is a feature-packed, cross-platform game engine to create 2D and 3D games from a unified interface.",
+      "source": "https://github.com/godotengine/godot",
+      "legacy_path": "candidate-7d7f2210-e50e-4ee9-965e-148391812ed5"
+    },
+    {
+      "name": "Blender",
+      "slug": "blender",
+      "description": "Blender is the free and open source 3D creation suite.",
+      "source": "https://github.com/blender/blender",
+      "legacy_path": "candidate-057d6eac-185c-4df9-957b-6ba10a9cce88"
+    },
+    {
+      "name": "curl",
+      "slug": "curl",
+      "description": "curl is a command-line tool for transferring data from or to a server using URLs.",
+      "source": "https://raw.githubusercontent.com/curl/curl/master/README.md",
+      "legacy_path": "candidate-fefdab25-2e80-404e-a8f4-a8a3efa034f1"
+    },
+    {
+      "name": "Git",
+      "slug": "git",
+      "description": "Git is a fast, scalable, distributed revision control system",
+      "source": "https://raw.githubusercontent.com/git/git/master/README.md",
+      "legacy_path": "candidate-af1c4343-57f4-4f99-933a-8fcfa4ea92be"
+    },
+    {
+      "name": "rclone",
+      "slug": "rclone",
+      "description": "Rclone (\"rsync for cloud storage\") is a command-line program to sync files and directories to and from different cloud storage providers.",
+      "source": "https://raw.githubusercontent.com/rclone/rclone/master/README.md",
+      "legacy_path": "candidate-069e80bd-7936-4ca6-87fe-97787f49c132"
+    },
+    {
+      "name": "MuseScore",
+      "slug": "musescore",
+      "description": "MuseScore Studio is an open source and free music notation software.",
+      "source": "https://github.com/musescore/MuseScore",
+      "legacy_path": "candidate-99efd358-2cd1-4918-80a8-5e117943a58c"
+    },
+    {
+      "name": "Ardour",
+      "slug": "ardour",
+      "description": "A free and open-source digital audio workstation for recording, editing and mixing audio and MIDI.",
+      "source": "https://github.com/Ardour/ardour",
+      "legacy_path": "candidate-444c0b70-c48c-4e55-af5a-8305a016e236"
+    },
+    {
+      "name": "RawTherapee",
+      "slug": "rawtherapee",
+      "description": "A powerful cross-platform raw photo processing program",
+      "source": "https://github.com/RawTherapee/RawTherapee",
+      "legacy_path": "candidate-4151fa9c-2598-4f86-be08-b8ebe431ca72"
+    },
+    {
+      "name": "HandBrake",
+      "slug": "handbrake",
+      "description": "HandBrake is an open-source video transcoder available for Linux, Mac, and Windows",
+      "source": "https://github.com/HandBrake/HandBrake",
+      "legacy_path": "candidate-ad0e9025-e248-4716-9ac7-08ffa7a5f6c8"
+    },
+    {
+      "name": "Inkscape",
+      "slug": "inkscape",
+      "description": "Inkscape vector image editor",
+      "source": "https://gitlab.com/inkscape/inkscape",
+      "legacy_path": "candidate-8bc6fc1c-262d-4e4c-ba8d-a386df43fb26"
+    },
+    {
+      "name": "Krita",
+      "slug": "krita",
+      "description": "Krita is a professional FREE and open source painting program.",
+      "source": "https://krita.org/en/",
+      "legacy_path": "candidate-2c6adb09-262e-4766-a2bd-adc425433a7e"
+    },
+    {
+      "name": "Kdenlive",
+      "slug": "kdenlive",
+      "description": "A free and open-source multitrack video editor from the KDE community.",
+      "source": "https://kdenlive.org",
+      "legacy_path": null
+    },
+    {
+      "name": "AppFlowy",
+      "slug": "appflowy",
+      "description": "An open-source, local-first workspace for docs, databases and boards.",
+      "source": "https://appflowy.io",
+      "legacy_path": null
+    },
+    {
+      "name": "AFFiNE",
+      "slug": "affine",
+      "description": "An open-source, local-first workspace combining docs, whiteboards and databases.",
+      "source": "https://affine.pro",
+      "legacy_path": null
+    },
+    {
+      "name": "Mattermost",
+      "slug": "mattermost",
+      "description": "A self-hosted, open-source collaboration platform for channels, threads and calls.",
+      "source": "https://mattermost.com",
+      "legacy_path": null
+    },
+    {
+      "name": "Element",
+      "slug": "element",
+      "description": "An open-source client for Matrix, the federated, encrypted communication protocol.",
+      "source": "https://element.io",
+      "legacy_path": null
+    },
+    {
+      "name": "Penpot",
+      "slug": "penpot",
+      "description": "An open-source design and prototyping platform for product teams.",
+      "source": "https://penpot.app",
+      "legacy_path": null
+    },
+    {
+      "name": "Jitsi Meet",
+      "slug": "jitsi-meet",
+      "description": "A free and open-source video conferencing platform you can self-host.",
+      "source": "https://jitsi.org",
+      "legacy_path": null
+    },
+    {
+      "name": "Bitwarden",
+      "slug": "bitwarden",
+      "description": "An open-source password manager for individuals and teams.",
+      "source": "https://bitwarden.com",
+      "legacy_path": null
+    }
+  ]
+}
